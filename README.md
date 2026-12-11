@@ -19,8 +19,6 @@ O programa recebe a quantidade de **vitórias** e **derrotas** de um herói, cal
 | 91 a 100     | Lendário  |
 | 101 ou mais  | Imortal   |
 
-> **Observação:** o enunciado original diz "menor do que 10 = Ferro" e "entre 11 e 20 = Bronze", o que deixaria o valor **10** sem nível. Aqui, 10 vitórias foi considerado **Ferro**.
-
 ## 🧠 Conceitos utilizados
 
 - **Variáveis** – guardam vitórias, derrotas, saldo e nível
